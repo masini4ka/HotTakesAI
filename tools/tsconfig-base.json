@@ -1,0 +1,39 @@
+// TypeScript config defaults for each sub-project (src, test, etc).
+{
+  "$schema": "https://json.schemastore.org/tsconfig.json",
+
+  "compilerOptions": {
+
+    "composite": true,
+
+    // Maximize type checking.
+    "allowUnreachableCode": false,
+    "allowUnusedLabels": false,
+    "exactOptionalPropertyTypes": true,
+    "forceConsistentCasingInFileNames": true,
+    "noImplicitOverride": true,
+    "noUncheckedIndexedAccess": true,
+    "noUncheckedSideEffectImports": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "resolveJsonModule": true,
+    "strict": true,
+
+    "types": [],
+
+    "isolatedModules": true,
+
+    "esModuleInterop": true,
+
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+
+    "skipLibCheck": true,
+    "skipDefaultLibCheck": true,
+
+    "sourceMap": true,
+
+    "target": "ES2023"
+  },
+  "exclude": ["dist", "node_modules", ".*/"]
+}
